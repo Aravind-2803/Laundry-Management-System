@@ -401,7 +401,7 @@ copies or substantial portions of the Software.
 
 **Aravind**
 
-- GitHub: https://github.com/Aravind-2803/Laundry-Management-System
+- GitHub: [Aravind-2803](https://github.com/Aravind-2803/Laundry-Management-System)
 - Email: aravindv2803@gmail.com
 
 ---
